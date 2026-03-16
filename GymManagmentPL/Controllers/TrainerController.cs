@@ -52,9 +52,9 @@ namespace GymManagmentPL.Controllers
             }
            var res= _trainerService.CreateMember(trainerTocreateViewModel);
             if (res)
-                TempData["SuccessMessage"] = "Member Created Successfully";
+                TempData["SuccessMessage"] = "Trainer Created Successfully";
             else
-                TempData["ErrorMessage"] = "Member Failed To Create";
+                TempData["ErrorMessage"] = "Trainer Failed To Create";
             return RedirectToAction(nameof(Index));
 
         }
@@ -93,7 +93,7 @@ namespace GymManagmentPL.Controllers
             }
             else
             {
-                TempData["ErrorMessage"] = "trainer Not Updated";
+                TempData["ErrorMessage"] = "Trainer Not Updated";
             }
             return RedirectToAction(nameof(Index));
         }
@@ -111,7 +111,7 @@ namespace GymManagmentPL.Controllers
             var trainer = _trainerService.GetTrainerDetails(id);
             if (trainer is null)
             {
-                TempData["ErrorMessage"] = "Member Not Found !!";
+                TempData["ErrorMessage"] = "Trainer Not Found !!";
                 return RedirectToAction(nameof(Index));
             }
             ViewBag.Id = id;
@@ -124,11 +124,11 @@ namespace GymManagmentPL.Controllers
            
                 if (res)
                 {
-                    TempData["SuccessMessage"] = "Member Deleted successfully";
+                    TempData["SuccessMessage"] = "Trainer Deleted successfully";
                 }
                 else
                 {
-                    TempData["ErrorMessage"] = "Member Can't Be Removed";
+                    TempData["ErrorMessage"] = "Trainer Can't Be Removed";
                 }
             return RedirectToAction(nameof(Index));
         }

@@ -39,6 +39,7 @@ namespace GymManagmentBLL.Services.Classes
                     Email = trainerTocreate.Email,
                     Phone = trainerTocreate.Phone,
                     Specialties = trainerTocreate.Specialties,
+                    DateOfBirth=trainerTocreate.DateOfBrith,
                     Address = new Address
                     {
                         BuildingNumber = trainerTocreate.BuildingNumber,

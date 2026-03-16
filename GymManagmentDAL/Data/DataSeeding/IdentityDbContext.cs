@@ -45,7 +45,7 @@ namespace GymManagmentDAL.Data.DataSeeding
                         FirstName = "Mohamed",
                         LastName = "Mostafa2",
                         UserName = "MohamedMostafa2",
-                        Email = "Test2.com",
+                        Email = "Test2@gmail.com",
                         PhoneNumber = "01223456789"
                     };
                     userManager.CreateAsync(Admin, "P@ssw0rd").Wait();
